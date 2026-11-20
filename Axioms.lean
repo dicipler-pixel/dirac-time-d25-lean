@@ -1,0 +1,36 @@
+import DiracTimeD25
+open DiracTimeD25
+#print axioms eta_eq_roots
+#print axioms eta_eq_card_sub_card
+#print axioms charpoly_neg_eq
+#print axioms eta_neg
+#print axioms eta_one
+#print axioms eta_eq_zero_of_anticommute
+#print axioms eta_eq_zero_of_chiral
+#print axioms eta_eq_zero_of_unitary_conj
+#print axioms eta_eq_zero_of_unitary_chiral
+#print axioms pauliSymbol_isHermitian
+#print axioms σ₃_pauliSymbol_σ₃
+#print axioms pauli_eta_eq_zero
+#print axioms alex31_poly
+#print axioms alex41_poly
+#print axioms circ_add_inv
+#print axioms alex31_circle
+#print axioms alex41_circle
+#print axioms cos_two_pi_eq_half_iff
+#print axioms alex31_circle_eq_zero_iff
+#print axioms alex31_circle_eq_zero_iff'
+#print axioms alex31_poly_circle_eq_zero_iff
+#print axioms one_le_alex41_real
+#print axioms alex41_real_pos
+#print axioms alex41_circle_ne_zero
+#print axioms alex41_poly_circle_ne_zero
+#print axioms alex31_wall_at_sixth
+#print axioms floor_sub_floor_eq
+#print axioms odometer_identity
+#print axioms mem_crossings_iff
+#print axioms floor_sub_floor_eq_card_crossings
+#print axioms card_crossings_eq_odometer
+#print axioms etaCircle_add_one
+#print axioms floor_add_one_sub_floor
+#print axioms etaCircle_quarter

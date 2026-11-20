@@ -1,0 +1,11 @@
+name = "dirac_time_d25"
+version = "0.1.0"
+defaultTargets = ["DiracTimeD25"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "master"
+
+[[lean_lib]]
+name = "DiracTimeD25"
